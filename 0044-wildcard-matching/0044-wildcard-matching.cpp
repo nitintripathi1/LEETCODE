@@ -14,24 +14,24 @@ bool solve(int i , int j , string &s , string &p){
         }
         return true;
     }
-    if(dp[i+1][j+1] != -1){
-        return dp[i+1][j+1];
+    if(dp[i][j] != -1){
+        return dp[i][j];
     }
     if(s[i] == p[j] || p[j] == '?'){
-        return dp[i+1][j+1] = solve(i-1 , j-1 , s , p);
+        return dp[i][j] = solve(i-1 , j-1 , s , p);
     }
     else if(p[j] == '*'){
-        return dp[i+1][j+1] = (solve(i-1 , j , s , p) || solve(i , j-1 , s , p));
+        return dp[i][j] = (solve(i-1 , j , s , p) || solve(i , j-1 , s , p));
     }
     else {
-        return dp[i+1][j+1] = false;
+        return dp[i][j] = false;
     }
 }
     bool isMatch(string s, string p) {
           int n = s.size();
         int m = p.size();
 
-        dp.assign(n+1, vector<int>(m+1, -1));
+        dp.assign(n, vector<int>(m, -1));
         return  solve(n -1 , m -1, s , p);
     }
 };
