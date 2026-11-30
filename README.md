@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/nitintripathi1/LEETCODE/tree/master/0024-swap-nodes-in-pairs) |
+| [0044-wildcard-matching](https://github.com/nitintripathi1/LEETCODE/tree/master/0044-wildcard-matching) |
 | [0224-basic-calculator](https://github.com/nitintripathi1/LEETCODE/tree/master/0224-basic-calculator) |
 | [2094-finding-3-digit-even-numbers](https://github.com/nitintripathi1/LEETCODE/tree/master/2094-finding-3-digit-even-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/nitintripathi1/LEETCODE/tree/master/3483-unique-3-digit-even-numbers) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/nitintripathi1/LEETCODE/tree/master/0044-wildcard-matching) |
 | [0055-jump-game](https://github.com/nitintripathi1/LEETCODE/tree/master/0055-jump-game) |
 | [0334-increasing-triplet-subsequence](https://github.com/nitintripathi1/LEETCODE/tree/master/0334-increasing-triplet-subsequence) |
 | [0621-task-scheduler](https://github.com/nitintripathi1/LEETCODE/tree/master/0621-task-scheduler) |
@@ -261,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/nitintripathi1/LEETCODE/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/nitintripathi1/LEETCODE/tree/master/0032-longest-valid-parentheses) |
+| [0044-wildcard-matching](https://github.com/nitintripathi1/LEETCODE/tree/master/0044-wildcard-matching) |
 | [0058-length-of-last-word](https://github.com/nitintripathi1/LEETCODE/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/nitintripathi1/LEETCODE/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/nitintripathi1/LEETCODE/tree/master/0076-minimum-window-substring) |
@@ -299,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/nitintripathi1/LEETCODE/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/nitintripathi1/LEETCODE/tree/master/0032-longest-valid-parentheses) |
+| [0044-wildcard-matching](https://github.com/nitintripathi1/LEETCODE/tree/master/0044-wildcard-matching) |
 | [0055-jump-game](https://github.com/nitintripathi1/LEETCODE/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/nitintripathi1/LEETCODE/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/nitintripathi1/LEETCODE/tree/master/0063-unique-paths-ii) |
