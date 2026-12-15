@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1048-longest-string-chain](https://github.com/nitintripathi1/LEETCODE/tree/master/1048-longest-string-chain) |
 | [1051-height-checker](https://github.com/nitintripathi1/LEETCODE/tree/master/1051-height-checker) |
 | [1110-delete-nodes-and-return-forest](https://github.com/nitintripathi1/LEETCODE/tree/master/1110-delete-nodes-and-return-forest) |
+| [1254-number-of-closed-islands](https://github.com/nitintripathi1/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1331-rank-transform-of-an-array](https://github.com/nitintripathi1/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/nitintripathi1/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1480-running-sum-of-1d-array](https://github.com/nitintripathi1/LEETCODE/tree/master/1480-running-sum-of-1d-array) |
@@ -304,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/nitintripathi1/LEETCODE/tree/master/0733-flood-fill) |
 | [0814-binary-tree-pruning](https://github.com/nitintripathi1/LEETCODE/tree/master/0814-binary-tree-pruning) |
 | [1110-delete-nodes-and-return-forest](https://github.com/nitintripathi1/LEETCODE/tree/master/1110-delete-nodes-and-return-forest) |
+| [1254-number-of-closed-islands](https://github.com/nitintripathi1/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/nitintripathi1/LEETCODE/tree/master/1971-find-if-path-exists-in-graph) |
 | [1992-find-all-groups-of-farmland](https://github.com/nitintripathi1/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
@@ -544,6 +546,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/nitintripathi1/LEETCODE/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0695-max-area-of-island](https://github.com/nitintripathi1/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/nitintripathi1/LEETCODE/tree/master/0733-flood-fill) |
+| [1254-number-of-closed-islands](https://github.com/nitintripathi1/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/nitintripathi1/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/nitintripathi1/LEETCODE/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/nitintripathi1/LEETCODE/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -586,6 +589,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/nitintripathi1/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/nitintripathi1/LEETCODE/tree/master/0733-flood-fill) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/nitintripathi1/LEETCODE/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [1254-number-of-closed-islands](https://github.com/nitintripathi1/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/nitintripathi1/LEETCODE/tree/master/1971-find-if-path-exists-in-graph) |
 | [1992-find-all-groups-of-farmland](https://github.com/nitintripathi1/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 ## 0-1 Knapsack
@@ -705,6 +709,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/nitintripathi1/LEETCODE/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/nitintripathi1/LEETCODE/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/nitintripathi1/LEETCODE/tree/master/0695-max-area-of-island) |
+| [1254-number-of-closed-islands](https://github.com/nitintripathi1/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/nitintripathi1/LEETCODE/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
