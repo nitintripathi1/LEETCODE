@@ -1,12 +1,12 @@
 class Solution {
 public:
     void dfs(vector<vector<char>>&grid , int i , int j , int m , int n){
-        if(i >= m || j >= n || i < 0 || j < 0 || grid[i][j] == '0' || grid[i][j] == '$'){
+        if(i >= m || j >= n || i < 0 || j < 0 || grid[i][j] == '0'){
         
             return;
         }
     
-        grid[i][j] = '$';
+        grid[i][j] = '0';
         dfs(grid , i+1 , j , m , n);
         dfs(grid , i , j+1 , m , n);
         dfs(grid ,i-1 , j , m ,n);
