@@ -212,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0368-largest-divisible-subset](https://github.com/nitintripathi1/LEETCODE/tree/master/0368-largest-divisible-subset) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/nitintripathi1/LEETCODE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/nitintripathi1/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/nitintripathi1/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/nitintripathi1/LEETCODE/tree/master/0728-self-dividing-numbers) |
 | [0836-rectangle-overlap](https://github.com/nitintripathi1/LEETCODE/tree/master/0836-rectangle-overlap) |
 | [0973-k-closest-points-to-origin](https://github.com/nitintripathi1/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
@@ -313,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/nitintripathi1/LEETCODE/tree/master/0547-number-of-provinces) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/nitintripathi1/LEETCODE/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/nitintripathi1/LEETCODE/tree/master/0590-n-ary-tree-postorder-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/nitintripathi1/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/nitintripathi1/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/nitintripathi1/LEETCODE/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/nitintripathi1/LEETCODE/tree/master/0785-is-graph-bipartite) |
@@ -607,6 +609,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/nitintripathi1/LEETCODE/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/nitintripathi1/LEETCODE/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/nitintripathi1/LEETCODE/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/nitintripathi1/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/nitintripathi1/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/nitintripathi1/LEETCODE/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/nitintripathi1/LEETCODE/tree/master/0785-is-graph-bipartite) |
@@ -757,6 +760,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/nitintripathi1/LEETCODE/tree/master/0078-subsets) |
+| [0672-bulb-switcher-ii](https://github.com/nitintripathi1/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 ## Brainteaser
 |  |
 | ------- |
