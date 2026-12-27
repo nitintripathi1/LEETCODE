@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0674-longest-continuous-increasing-subsequence](https://github.com/nitintripathi1/LEETCODE/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0695-max-area-of-island](https://github.com/nitintripathi1/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/nitintripathi1/LEETCODE/tree/master/0733-flood-fill) |
+| [0740-delete-and-earn](https://github.com/nitintripathi1/LEETCODE/tree/master/0740-delete-and-earn) |
 | [0845-longest-mountain-in-array](https://github.com/nitintripathi1/LEETCODE/tree/master/0845-longest-mountain-in-array) |
 | [0912-sort-an-array](https://github.com/nitintripathi1/LEETCODE/tree/master/0912-sort-an-array) |
 | [0941-valid-mountain-array](https://github.com/nitintripathi1/LEETCODE/tree/master/0941-valid-mountain-array) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/nitintripathi1/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/nitintripathi1/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/nitintripathi1/LEETCODE/tree/master/0621-task-scheduler) |
+| [0740-delete-and-earn](https://github.com/nitintripathi1/LEETCODE/tree/master/0740-delete-and-earn) |
 | [0767-reorganize-string](https://github.com/nitintripathi1/LEETCODE/tree/master/0767-reorganize-string) |
 | [1048-longest-string-chain](https://github.com/nitintripathi1/LEETCODE/tree/master/1048-longest-string-chain) |
 | [1110-delete-nodes-and-return-forest](https://github.com/nitintripathi1/LEETCODE/tree/master/1110-delete-nodes-and-return-forest) |
@@ -420,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0583-delete-operation-for-two-strings](https://github.com/nitintripathi1/LEETCODE/tree/master/0583-delete-operation-for-two-strings) |
 | [0646-maximum-length-of-pair-chain](https://github.com/nitintripathi1/LEETCODE/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/nitintripathi1/LEETCODE/tree/master/0678-valid-parenthesis-string) |
+| [0740-delete-and-earn](https://github.com/nitintripathi1/LEETCODE/tree/master/0740-delete-and-earn) |
 | [0845-longest-mountain-in-array](https://github.com/nitintripathi1/LEETCODE/tree/master/0845-longest-mountain-in-array) |
 | [1048-longest-string-chain](https://github.com/nitintripathi1/LEETCODE/tree/master/1048-longest-string-chain) |
 | [1143-longest-common-subsequence](https://github.com/nitintripathi1/LEETCODE/tree/master/1143-longest-common-subsequence) |
