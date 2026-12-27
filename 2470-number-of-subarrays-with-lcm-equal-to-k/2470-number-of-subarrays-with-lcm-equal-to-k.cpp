@@ -11,7 +11,7 @@ public:
                     count++;
                 }
 
-                if (lcmValue > k || k % lcmValue != 0) {
+                if (lcmValue > k ) {
                     break;
                 }
             }
