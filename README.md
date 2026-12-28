@@ -327,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/nitintripathi1/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/nitintripathi1/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/nitintripathi1/LEETCODE/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/nitintripathi1/LEETCODE/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/nitintripathi1/LEETCODE/tree/master/0785-is-graph-bipartite) |
 | [0814-binary-tree-pruning](https://github.com/nitintripathi1/LEETCODE/tree/master/0814-binary-tree-pruning) |
 | [0841-keys-and-rooms](https://github.com/nitintripathi1/LEETCODE/tree/master/0841-keys-and-rooms) |
@@ -516,6 +517,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/nitintripathi1/LEETCODE/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0621-task-scheduler](https://github.com/nitintripathi1/LEETCODE/tree/master/0621-task-scheduler) |
 | [0658-find-k-closest-elements](https://github.com/nitintripathi1/LEETCODE/tree/master/0658-find-k-closest-elements) |
+| [0743-network-delay-time](https://github.com/nitintripathi1/LEETCODE/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/nitintripathi1/LEETCODE/tree/master/0767-reorganize-string) |
 | [0912-sort-an-array](https://github.com/nitintripathi1/LEETCODE/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/nitintripathi1/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
@@ -625,6 +627,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/nitintripathi1/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/nitintripathi1/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/nitintripathi1/LEETCODE/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/nitintripathi1/LEETCODE/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/nitintripathi1/LEETCODE/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/nitintripathi1/LEETCODE/tree/master/0841-keys-and-rooms) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/nitintripathi1/LEETCODE/tree/master/0958-check-completeness-of-a-binary-tree) |
@@ -758,6 +761,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/nitintripathi1/LEETCODE/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/nitintripathi1/LEETCODE/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/nitintripathi1/LEETCODE/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/nitintripathi1/LEETCODE/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/nitintripathi1/LEETCODE/tree/master/1971-find-if-path-exists-in-graph) |
@@ -786,4 +790,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/nitintripathi1/LEETCODE/tree/master/0785-is-graph-bipartite) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/nitintripathi1/LEETCODE/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/nitintripathi1/LEETCODE/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
